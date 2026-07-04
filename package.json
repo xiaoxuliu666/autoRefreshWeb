@@ -1,0 +1,22 @@
+{
+  "name": "refresh-web",
+  "version": "1.0.0",
+  "description": "Open configured websites and refresh them automatically on an interval or at fixed times.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "settings": "node src/index.js settings",
+    "check": "node --check src/index.js"
+  },
+  "keywords": [
+    "browser",
+    "refresh",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.45.0"
+  }
+}

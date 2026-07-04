@@ -1,0 +1,33 @@
+{
+  "browser": {
+    "headless": false,
+    "slowMo": 0
+  },
+  "settings": {
+    "defaultEntryPage": "https://example.com",
+    "defaultRefreshEverySeconds": 60,
+    "defaultEntryPageHistory": [
+      "https://example.com"
+    ]
+  },
+  "sites": [
+    {
+      "name": "Example",
+      "url": "https://example.com",
+      "enabled": true,
+      "refreshEverySeconds": 60,
+      "refreshAt": []
+    },
+    {
+      "name": "Fixed time demo",
+      "url": "https://example.org",
+      "enabled": false,
+      "refreshEverySeconds": 0,
+      "refreshAt": [
+        "09:00",
+        "13:30",
+        "18:00"
+      ]
+    }
+  ]
+}
